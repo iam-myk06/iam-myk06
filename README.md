@@ -1,76 +1,121 @@
-# 👨‍💻 Mayank Kumar
+ <div align="center">
 
-<h3 align="center">Computer Science Student | Aspiring Software Engineer</h3>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=MAYANK.OS&fontSize=65&color=0:050816,50:101B3D,100:073B4C&stroke=36D9F5&strokeWidth=1&fontColor=FFFFFF&animation=fadeIn&desc=THE%20DEVELOPER%20COMMAND%20CENTER&descSize=15&descAlignY=72" width="100%"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub;Building+Ideas+Into+Reality;Learning+%26+Building+Every+Day;Future+Software+Engineer" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=36D9F5&center=true&vCenter=true&width=650&lines=Initializing+MAYANK.OS...;Computer+Science+Student;Building+the+future+with+code;Exploring+AI+%7C+Software+%7C+Web;One+commit+closer+to+the+goal." />
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-iam--myk06-101B2B?style=for-the-badge&logo=github&logoColor=36D9F5)](https://github.com/iam-myk06)
+![Profile Views](https://komarev.com/ghpvc/?username=iam-myk06&style=for-the-badge&color=101B2B&label=PROFILE+VIEWS)
+
+</div>
 
 ---
 
-## 🖥️ SYSTEM PROFILE
+### `01 // SYSTEM.IDENTITY`
 
-```yaml
-USER: Mayank Kumar
-USERNAME: iam-myk06
-EDUCATION: B.Tech Computer Science
-LOCATION: Indore, India
-ROLE: Student Developer
-MISSION: Become a Professional Software Engineer
+```js
+const mayank = {
+    name: "Mayank Kumar",
+    username: "iam-myk06",
+    education: "B.Tech - Computer Science",
+    location: "India",
+    role: "Aspiring Software Engineer",
 
-CURRENTLY_LEARNING:
-  - C++
-  - Python
-  - Web Development
+    languages: ["C++", "Python", "JavaScript"],
+    web: ["HTML", "CSS", "JavaScript"],
 
-INTERESTS:
-  - Artificial Intelligence
-  - Full Stack Development
-  - Problem Solving
-  - Building Real World Projects
+    interests: [
+        "Artificial Intelligence",
+        "Full Stack Development",
+        "Problem Solving",
+        "Building Cool Things"
+    ],
+
+    philosophy: "Learn. Build. Break. Improve."
+};
 ```
 
-## ⚡ TECH STACK
+### `02 // TECHNOLOGY.ARSENAL`
 
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,git,github,vscode&theme=dark"/>
-</p>
+<div align="center">
 
-## 🚀 MY PROJECTS
+<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,git,github,vscode&theme=dark&perline=8"/>
 
-### Instagram Clone
-A frontend Instagram clone built using HTML.
+<br/><br/>
 
-### Facebook Clone
-A Facebook website clone built during my GitHub learning journey.
+![C++](https://img.shields.io/badge/C++-Learning-36D9F5?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Learning-FFD43B?style=flat-square&logo=python&logoColor=black)
+![Web](https://img.shields.io/badge/Web_Development-Building-9B8AFF?style=flat-square)
 
-More projects coming soon!
+</div>
 
-## 📊 GITHUB STATISTICS
+### `03 // PROJECTS.LAB`
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=iam-myk06&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=iam-myk06&theme=tokyonight&hide_border=true" width="48%"/>
-</p>
+<table>
+<tr>
+<td width="50%">
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iam-myk06&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+**📸 Instagram Clone**
 
-## 🌐 CONNECT WITH ME
+Frontend development experiment.
 
-<p>
-<a href="https://github.com/iam-myk06">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-</p>
+[VIEW REPOSITORY ↗](https://github.com/iam-myk06/instagram-clone)
+
+</td>
+<td width="50%">
+
+**🌐 Facebook Clone**
+
+Social media interface recreation.
+
+[VIEW REPOSITORY ↗](https://github.com/iam-myk06/fb-clone-website)
+
+</td>
+</tr>
+</table>
+
+> More experiments and ambitious projects are on the way.
+
+### `04 // GITHUB.ANALYTICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=iam-myk06&show_icons=true&theme=transparent&hide_border=true&title_color=36D9F5&icon_color=9B8AFF&text_color=C9D5E8&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=iam-myk06&theme=transparent&hide_border=true&ring=36D9F5&fire=9B8AFF&currStreakLabel=36D9F5"/>
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iam-myk06&layout=compact&theme=transparent&hide_border=true&title_color=36D9F5&text_color=C9D5E8"/>
+
+</div>
+
+### `05 // CONTRIBUTION.MATRIX`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=iam-myk06&bg_color=050816&color=36D9F5&line=9B8AFF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+### `06 // CONNECT.PROTOCOL`
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Connect-101B2B?style=for-the-badge&logo=github)](https://github.com/iam-myk06)
+
+</div>
 
 ---
 
-<p align="center">
-<b>💻 Code | 🚀 Build | 🧠 Learn | 🔥 Repeat</b>
-</p>
+<div align="center">
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,100:004e92&height=120&section=footer"/>
-</p>
+### `SYSTEM.MESSAGE`
+
+**"Great software isn't just written. It's engineered."**
+
+<sub>Designed & engineered by Mayank Kumar · MAYANK.OS</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:073B4C,50:101B3D,100:050816&height=120&section=footer" width="100%"/>
+
+</div>
